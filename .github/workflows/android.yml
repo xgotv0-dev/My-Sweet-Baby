@@ -12,12 +12,6 @@ jobs:
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
-        
-      - name: Setup Java
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
           cache: gradle
 
       - name: Install dependencies
